@@ -1,4 +1,4 @@
-# Download e Instalação do Asterisk
+Download e Instalação do Asterisk
 
 Neste laboratório nós iremos aprender como instalar o Asterisk passo à passo
 
